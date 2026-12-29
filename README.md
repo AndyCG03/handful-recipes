@@ -1,9 +1,18 @@
-# Handful Recipes
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/handful-recipes.png" alt="Handful Recipes" width="100%">
+</p>
 
-**Some recipes were never written.** Record someone you love while they cook. Handful Recipes turns the video into a living recipe: every step linked to its moment in the video, every "un puñito" kept as it was said and shown (never converted into invented grams), and questions about what was left unsaid, which the cook can answer with a voice note.
+<h1 align="center">Handful Recipes</h1>
 
-- **Live product:** https://handful-recipes.vercel.app
-- **Demo video:** https://youtu.be/tsUVpbcjqhM
+<p align="center">Some recipes were never written</p>
+
+<p align="center">
+  <a href="https://handful-recipes.vercel.app"><b>Live product</b></a> ·
+  <a href="https://youtu.be/tsUVpbcjqhM"><b>Demo video</b></a>
+</p>
+
+Record someone you love while they cook. Handful Recipes turns the video into a living recipe: every step linked to its moment in the video, every "un puñito" kept as it was said and shown (never converted into invented grams), and questions about what was left unsaid, which the cook can answer with a voice note.
+
 - **Judges:** demo account credentials are in the submission form
 - **Hackathon:** Meta Global AI Developer Hackathon 2026 · Indie Developer Track · *Build for Your World*
 - **Team:** Devisi Coder — Andy Clemente (andycg)
@@ -45,3 +54,10 @@ Accuracy has not been measured on a labeled set yet. Background processing is no
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+<p align="center">
+  <sub>Built by <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
